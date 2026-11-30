@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riccos Kaffe</title>
+    <link rel="icon" type="image/svg+xml" href="grafik_/favicon.svg">
+
+    <!-- Google Fonts: Source Sans 3, Kalam, Roboto og Architects Daughter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Kalam:wght@400;700&family=Roboto:wght@300;400;500&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="general.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="Riccos Kaffe">
+                <img src="grafik_/logo_creme.svg" alt="Riccos Kaffe" class="logo-img">
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#" data-i18n="nav_cafes">KAFFEBARER</a>
+                <a href="#" data-i18n="nav_menu">MENU</a>
+                <a href="#" data-i18n="nav_coffee">KAFFE</a>
+                <a href="#" data-i18n="nav_jobs">JOB</a>
+                <a href="#" data-i18n="nav_climate">KLIMA</a>
+                <a href="#" data-i18n="nav_contact">KONTAKT</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="lang-switcher" aria-label="Vælg sprog">
+                    <button type="button" class="lang-btn active" data-lang="da">DK</button>
+                    <span class="lang-divider" aria-hidden="true">/</span>
+                    <button type="button" class="lang-btn" data-lang="en">EN</button>
+                </div>
+
+                <!-- Burgermenu knap (kun synlig på mobil) -->
+                <button class="burger-menu" id="burgerMenu" type="button" aria-label="Åbn menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-grid container">
+                <div class="hero-left">
+                    <h1 data-i18n-html="hero_title">FIND DIN<br>NÆRMESTE<br><span id="heroRiccos">RICCOS</span></h1>
+                    <p data-i18n="hero_text">God kaffe, friskbagte favoritter og plads til de lange samtaler. Kig forbi
+                        din nærmeste Riccos.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#" class="cta-btn cta-btn-orange">
+                            <span data-i18n="btn_find_riccos">Find din Riccos</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="4" y1="12" x2="20" y2="12"></line>
+                                <polyline points="14 6 20 12 14 18"></polyline>
+                            </svg>
+                        </a>
+
+                        <a href="#" class="cta-btn cta-btn-orange-outline">
+                            <span data-i18n="btn_see_menu">Se menukort</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="4" y1="12" x2="20" y2="12"></line>
+                                <polyline points="14 6 20 12 14 18"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <img src="img_/heroimg2.webp" alt="Morgenmad og kaffe ved Riccos Kaffebar" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- MÆRK RICCOS + KARRUSEL -->
+        <section class="about-section" id="maerk-riccos">
+            <div class="about-grid container">
+                <div class="about-content">
+                    <h2 data-i18n="about_title">NYD RICCOS</h2>
+                    <p data-i18n="about_p1">Kaffen er ikke en religion eller en videnskab eller en livsstil, men en
+                        pause uden støj, som er
+                        simpel, ren og ukompliceret.</p>
+                    <p data-i18n="about_p2">Nyd den.</p>
+                </div>
+
+                <div class="carousel-wrapper">
+                    <div class="carousel-track">
+                        <!-- Sæt 1 -->
+                        <img src="img_/karusel1.webp" alt="Riccos stemning 1">
+                        <img src="img_/karusel2.webp" alt="Riccos stemning 2">
+                        <img src="img_/karusel3.webp" alt="Riccos stemning 3">
+                        <img src="img_/karusel4.webp" alt="Riccos stemning 4">
+                        <img src="img_/karusel5.webp" alt="Riccos stemning 5">
+                        <!-- Sæt 2 (til uendelig glidende karrusel) -->
+                        <img src="img_/karusel1.webp" alt="" aria-hidden="true">
+                        <img src="img_/karusel2.webp" alt="" aria-hidden="true">
+                        <img src="img_/karusel3.webp" alt="" aria-hidden="true">
+                        <img src="img_/karusel4.webp" alt="" aria-hidden="true">
+                        <img src="img_/karusel5.webp" alt="" aria-hidden="true">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAFÉ LOKATIONER (3 CARDS) -->
+        <section class="locations-section">
+            <div class="locations-container container">
+                <div class="locations-grid">
+                    <a href="#" class="location-card">
+                        <img src="img_/valby.webp" alt="Riccos Valby - Valby Langgade 66" class="location-img">
+                        <div class="location-info">
+                            <h2>VALBY</h2>
+                            <p class="location-address">Valby langgade 66</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="location-card">
+                        <img src="img_/vesterbro.webp" alt="Riccos Vesterbro - Istedgade 119" class="location-img">
+                        <div class="location-info">
+                            <h2>VESTERBRO</h2>
+                            <p class="location-address">Istedgade 119</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="location-card">
+                        <img src="img_/nørrebro.webp" alt="Riccos Nørrebro - Stefansgade 15" class="location-img">
+                        <div class="location-info">
+                            <h2>NØRREBRO</h2>
+                            <p class="location-address">Stefansgade 15</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="locations-footer">
+                    <p data-i18n="locations_text">Hos Riccos finder du ni hyggelige caféer fordelt rundt på Sjælland.
+                        Hver café har sin egen charme
+                        og atmosfære, men fælles for dem alle er kærligheden til god kaffe og hyggelige øjeblikke.</p>
+                    <a href="#" class="cta-btn cta-btn-orange-outline">
+                        <span data-i18n="btn_find_riccos">Find din Riccos</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="4" y1="12" x2="20" y2="12"></line>
+                            <polyline points="14 6 20 12 14 18"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- KLIMA VIDEO SEKTION -->
+        <section class="klima-section">
+            <video autoplay muted loop playsinline class="klima-media">
+                <source src="klima.mp4" type="video/mp4">
+                Din browser understøtter ikke video-tagget.
+            </video>
+            <div class="klima-overlay"></div>
+
+            <div class="klima-content container">
+                <p data-i18n="climate_text">Hos Riccos vælger vi ansvarlige råvarer og leverandører og driver vores egen
+                    kaffefarm i Mexico med
+                    fokus på bæredygtighed.</p>
+                <a href="#" class="cta-btn cta-btn-havremaelk">
+                    <span data-i18n="btn_greener_coffee">Grønnere kaffe</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <polyline points="14 6 20 12 14 18"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- RICCOS KAFFEVARIANTER (4 CARDS MED SPLASH SVG HOVER) -->
+        <section class="variants-section">
+            <div class="variants-container container">
+                <h2 data-i18n="variants_title">RICCOS KAFFEVARIANTER</h2>
+
+                <div class="variants-grid">
+                    <a href="#" class="variant-card">
+                        <img src="grafik_/splash1.svg" alt="" class="variant-splash" aria-hidden="true">
+                        <img src="img_/kaffevariant1.webp" alt="White Magic - Costa Rica" class="variant-bag">
+                    </a>
+
+                    <a href="#" class="variant-card">
+                        <img src="grafik_/splash2.svg" alt="" class="variant-splash" aria-hidden="true">
+                        <img src="img_/kaffevariant2.webp" alt="Bitches Brew - Etiopien" class="variant-bag">
+                    </a>
+
+                    <a href="#" class="variant-card">
+                        <img src="grafik_/splash3.svg" alt="" class="variant-splash" aria-hidden="true">
+                        <img src="img_/kaffevariant3.webp" alt="Orangu Tang - Guatemala" class="variant-bag">
+                    </a>
+
+                    <a href="#" class="variant-card">
+                        <img src="grafik_/splash4.svg" alt="" class="variant-splash" aria-hidden="true">
+                        <img src="img_/kaffevariant4.webp" alt="Black Death - Dolce" class="variant-bag">
+                    </a>
+                </div>
+
+                <div class="variants-footer">
+                    <a href="#" class="cta-btn cta-btn-havremaelk">
+                        <span data-i18n="btn_coffee">Kaffe</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="4" y1="12" x2="20" y2="12"></line>
+                            <polyline points="14 6 20 12 14 18"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSTAGRAM HIGHLIGHTS -->
+        <section class="insta-section">
+            <div class="insta-container container">
+                <h2 data-i18n="insta_title">INSTAGRAM HIGHLIGHTS</h2>
+
+                <div class="insta-grid">
+                    <a href="https://www.instagram.com/p/B7qV35-B1Cx/" target="_blank" rel="noopener noreferrer"
+                        class="insta-card">
+                        <img src="img_/insta1.webp" alt="Riccos Kaffe Instagram opslag 1" class="insta-img">
+                        <div class="insta-hover-bar">
+                            <span class="insta-handle">@Riccoskaffe</span>
+                            <span class="insta-link" data-i18n-html="insta_view">Se opslag &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/p/CQBHAeCB4em/" target="_blank" rel="noopener noreferrer"
+                        class="insta-card">
+                        <img src="img_/insta2.webp" alt="Riccos Kaffe Instagram opslag 2" class="insta-img">
+                        <div class="insta-hover-bar">
+                            <span class="insta-handle">@Riccoskaffe</span>
+                            <span class="insta-link" data-i18n-html="insta_view">Se opslag &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/p/BcKUyrxBSqf/" target="_blank" rel="noopener noreferrer"
+                        class="insta-card">
+                        <img src="img_/insta3.webp" alt="Riccos Kaffe Instagram opslag 3" class="insta-img">
+                        <div class="insta-hover-bar">
+                            <span class="insta-handle">@Riccoskaffe</span>
+                            <span class="insta-link" data-i18n-html="insta_view">Se opslag &rarr;</span>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/p/CQyRdPmByzx/" target="_blank" rel="noopener noreferrer"
+                        class="insta-card">
+                        <img src="img_/insta4.webp" alt="Riccos Kaffe Instagram opslag 4" class="insta-img">
+                        <div class="insta-hover-bar">
+                            <span class="insta-handle">@Riccoskaffe</span>
+                            <span class="insta-link" data-i18n-html="insta_view">Se opslag &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <p data-i18n="footer_hq">Hovedkontor Riccos Kaffe</p>
+                    <p>Amager landevej 119,</p>
+                    <p>2770 Kastrup</p>
+                    <p>Cvr: 38310976</p>
+                    <a href="https://www.findsmiley.dk/app/search?gruppe=ylRrrORGO-kk" target="_blank"
+                        rel="noopener noreferrer" class="footer-link footer-foedevare" data-i18n="footer_smiley">Se
+                        fødevarekontrol</a>
+                </div>
+
+                <div class="footer-social">
+                    <p data-i18n="footer_follow">Følg med via.</p>
+                    <a href="https://www.instagram.com/riccoskaffe/?hl=da" target="_blank" rel="noopener noreferrer"
+                        class="footer-link">Instagram</a>
+                    <a href="https://www.facebook.com/Riccos.Kaffebar/?locale=da_DK" target="_blank"
+                        rel="noopener noreferrer" class="footer-link">Facebook</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-brand">
+                    <img src="grafik_/logo_creme.svg" alt="Riccos Kaffe" class="footer-logo">
+                    <img src="grafik_/favicon.svg" alt="Riccos A-skilt" class="footer-sign">
+                </div>
+                <p class="footer-copy">&copy; 2026 Riccos</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
