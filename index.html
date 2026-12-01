@@ -16,6 +16,35 @@
 
     <link rel="stylesheet" href="general.css">
     <link rel="stylesheet" href="index.css">
+
+    <script>
+        // Sæt din ønskede adgangskode her
+        const korrektKode = "riccos";
+        let adgangGodkendt = false;
+
+        // Siden forbliver skjult (hvid), indtil koden er tastet rigtigt
+        document.documentElement.style.display = 'none';
+
+        while (!adgangGodkendt) {
+            let indtastetKode = prompt("Venligst indtast adgangskode for at se siden:");
+
+            // Hvis brugeren trykker 'Annuller' eller lukker boksen
+            if (indtastetKode === null) {
+                alert("Adgang nægtet.");
+                window.location.href = "about:blank"; // Sender dem væk fra siden
+                break;
+            }
+
+            if (indtastetKode === korrektKode) {
+                adgangGodkendt = true;
+                // Vis siden igen, når koden er rigtig
+                document.documentElement.style.display = '';
+            } else {
+                alert("Forkert kode! Prøv igen.");
+            }
+        }
+    </script>
+
 </head>
 
 <body>
